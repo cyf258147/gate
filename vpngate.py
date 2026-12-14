@@ -100,6 +100,8 @@ DEFAULT_EDGE_HOSTS = [
     "www.visa.com.sg:8443",
     "icook.tw:8443",
     "ip.sb:8443",
+    "www.moc.gov.tw:443",
+    "alternativeto.net:2053"，
 ]
 
 NON_TLS_PORTS = {80, 8080, 8880, 2052, 2082, 2086, 2095}
